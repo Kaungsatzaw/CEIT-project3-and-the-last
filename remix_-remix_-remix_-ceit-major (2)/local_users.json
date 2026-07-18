@@ -1,0 +1,32 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "username": "admin",
+    "student_id": "CEIT-001",
+    "batch": "Batch-12",
+    "password_hash": "$2a$10$Wb3rBskS5f7C6b59KqT5Eum72K2k6qGv7g1YjP.m6/uP3l2Z4KPeC",
+    "role": "admin",
+    "created_at": "2026-07-09T09:15:59.837Z",
+    "updated_at": "2026-07-09T09:15:59.837Z"
+  },
+  {
+    "id": "7fca8a59-6e8a-48c2-a089-b7d9df0bb8f3",
+    "username": "KaungSettZaw",
+    "student_id": "I.CEIT-2",
+    "batch": "Batch-13",
+    "password_hash": "$2b$10$bpyMlm9aqlD2KgkwQQhHD.jbv43X5yE4K3.1TzZiQEPXKUYK0CksC",
+    "role": "student",
+    "created_at": "2026-07-09T09:17:12.173Z",
+    "updated_at": "2026-07-09T09:17:12.173Z"
+  },
+  {
+    "id": "231fe6bc-baea-4e43-8590-bdf720c72811",
+    "username": "teststudent",
+    "student_id": "CEIT-123",
+    "batch": "Batch-14",
+    "password_hash": "$2b$10$WixjyGBZv9bKwgFXOjc93uh8BCnsV4JZOngOUvPz3Lu7ZTAs6XWmO",
+    "role": "student",
+    "created_at": "2026-07-09T09:55:59.395Z",
+    "updated_at": "2026-07-09T09:55:59.395Z"
+  }
+]
